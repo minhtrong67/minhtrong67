@@ -2,7 +2,7 @@
   "login": "minhtrong67",
   "level": 5,
   "overall": "B",
-  "overallPercentile": 0.750415157484835,
+  "overallPercentile": 0.7517943127055939,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 127,
+      "value": 132,
       "rank": "C",
-      "percentile": 0.7298135360103326
+      "percentile": 0.7379005718757398
     },
     {
       "code": "AGI",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 127
+      "value": 132
     },
     {
       "id": "unbroken",
@@ -145,7 +145,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 22
+      "value": 25
     },
     {
       "id": "gate-opener",
@@ -200,12 +200,12 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 41
+      "value": 42
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 27
+      "value": 28
     },
     {
       "id": "perfect-week",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 127
+      "value": 130
     },
     {
       "id": "boss-slayer",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 2,
@@ -496,10 +501,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 27,
-    "run": 0,
+    "perfectDays": 28,
+    "run": 1,
     "bestRun": 4,
-    "questsDone": 127,
+    "questsDone": 130,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -524,5 +529,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-11-28T00:31:31.912Z"
+  "syncedAt": "2026-11-28T22:45:46.153Z"
 }
