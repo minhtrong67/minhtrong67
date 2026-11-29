@@ -2,7 +2,7 @@
   "login": "minhtrong67",
   "level": 5,
   "overall": "B",
-  "overallPercentile": 0.7517943127055939,
+  "overallPercentile": 0.7525974651257102,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 132,
+      "value": 135,
       "rank": "C",
-      "percentile": 0.7379005718757398
+      "percentile": 0.7425522426943191
     },
     {
       "code": "AGI",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "achievement",
+      "subject": "polyglot",
+      "from": "2",
+      "to": "3",
+      "at": "2026-11-29T23:07:04.622Z"
+    },
     {
       "kind": "overall",
       "subject": "Overall rank",
@@ -97,13 +104,6 @@
       "from": "C",
       "to": "B",
       "at": "2026-11-24T03:19:03.546Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "weekend-warrior",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-22T22:27:12.141Z"
     }
   ],
   "achievements": [
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 132
+      "value": 135
     },
     {
       "id": "unbroken",
@@ -140,12 +140,12 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 7
+      "value": 9
     },
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 25
+      "value": 27
     },
     {
       "id": "gate-opener",
@@ -169,8 +169,8 @@
     },
     {
       "id": "polyglot",
-      "tier": 2,
-      "value": 7
+      "tier": 3,
+      "value": 8
     },
     {
       "id": "star-collector",
@@ -205,7 +205,7 @@
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 28
+      "value": 29
     },
     {
       "id": "perfect-week",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 130
+      "value": 133
     },
     {
       "id": "boss-slayer",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 3,
@@ -501,10 +506,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 28,
-    "run": 1,
+    "perfectDays": 29,
+    "run": 2,
     "bestRun": 4,
-    "questsDone": 130,
+    "questsDone": 133,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -529,5 +534,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-11-28T22:45:46.153Z"
+  "syncedAt": "2026-11-29T23:07:04.622Z"
 }
