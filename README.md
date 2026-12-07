@@ -8,11 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/minhtrong67/my-web-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-web-apps-dark.svg"><img src="assets/project-my-web-apps-light.svg" width="49%" alt="my-web-apps"></picture></a>&nbsp;<a href="https://github.com/minhtrong67/my-tauri-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-tauri-apps-dark.svg"><img src="assets/project-my-tauri-apps-light.svg" width="49%" alt="my-tauri-apps"></picture></a>
+<a href="https://github.com/minhtrong67/my-web-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-web-apps-dark.svg"><img src="assets/project-my-web-apps-light.svg" width="49%" alt="my-web-apps"></picture></a>&nbsp;<a href="https://github.com/minhtrong67/my-rust-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-rust-apps-dark.svg"><img src="assets/project-my-rust-apps-light.svg" width="49%" alt="my-rust-apps"></picture></a>
 
-<a href="https://github.com/minhtrong67/my-kotlin-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-kotlin-apps-dark.svg"><img src="assets/project-my-kotlin-apps-light.svg" width="49%" alt="my-kotlin-apps"></picture></a>&nbsp;<a href="https://github.com/minhtrong67/my-rust-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-rust-apps-dark.svg"><img src="assets/project-my-rust-apps-light.svg" width="49%" alt="my-rust-apps"></picture></a>
-
-<a href="https://github.com/minhtrong67/my-chrome-extensions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-chrome-extensions-dark.svg"><img src="assets/project-my-chrome-extensions-light.svg" width="49%" alt="my-chrome-extensions"></picture></a>&nbsp;<a href="https://github.com/minhtrong67/my-cli-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-cli-tools-dark.svg"><img src="assets/project-my-cli-tools-light.svg" width="49%" alt="my-cli-tools"></picture></a>
+<a href="https://github.com/minhtrong67/my-cli-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-cli-tools-dark.svg"><img src="assets/project-my-cli-tools-light.svg" width="49%" alt="my-cli-tools"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

@@ -1,37 +1,37 @@
 {
- "key": "19807d79",
+ "key": "6a0f38ff",
  "stars": 7,
- "contributions": 171,
+ "contributions": 176,
  "repos": 8,
  "followers": 1,
  "languages": [
   [
-   "JavaScript",
-   4814513
+   "TypeScript",
+   4365738
   ],
   [
-   "TypeScript",
-   4346575
+   "JavaScript",
+   4256231
   ],
   [
    "Kotlin",
-   1507786
-  ],
-  [
-   "CSS",
-   1483459
-  ],
-  [
-   "HTML",
-   1218164
+   1673354
   ],
   [
    "Rust",
-   1154003
+   1389634
+  ],
+  [
+   "CSS",
+   1296905
+  ],
+  [
+   "HTML",
+   836914
   ],
   [
    "Slint",
-   249486
+   348886
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 7,
     "today": true
    },
@@ -128,32 +128,33 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 16
  },
  "pins": [
   {
-   "name": "my-kotlin-apps",
-   "url": "https://github.com/minhtrong67/my-kotlin-apps",
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
    "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
    "topics": [
-    "android",
-    "android-app",
-    "android-application",
     "android-studio",
     "kotlin",
-    "kotlin-android",
-    "native-app",
-    "material-design-3",
-    "material-design-3-expressive"
+    "android-apps",
+    "jetpack-compose",
+    "material-3-expressive",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "apk-releases"
    ]
   },
   {
-   "name": "my-tauri-apps",
-   "url": "https://github.com/minhtrong67/my-tauri-apps",
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
    "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
    "fork": false,
    "stars": 1,
@@ -169,22 +170,6 @@
     "fluent-design",
     "javascript",
     "webview2"
-   ]
-  },
-  {
-   "name": "my-rust-apps",
-   "url": "https://github.com/minhtrong67/my-rust-apps",
-   "text": "rewrite microslop softwares with rust native",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": [
-    "desktop-app",
-    "egui",
-    "rust",
-    "slint",
-    "cargo",
-    "native-app"
    ]
   },
   {
@@ -204,8 +189,8 @@
    ]
   },
   {
-   "name": "my-chrome-extensions",
-   "url": "https://github.com/minhtrong67/my-chrome-extensions",
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
    "text": "lightweight chrome extensions support manifest v3",
    "fork": false,
    "stars": 1,
@@ -253,22 +238,23 @@
    ]
   },
   {
-   "name": "my-kotlin-apps",
-   "url": "https://github.com/minhtrong67/my-kotlin-apps",
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
    "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
    "topics": [
-    "android",
-    "android-app",
-    "android-application",
     "android-studio",
     "kotlin",
-    "kotlin-android",
-    "native-app",
-    "material-design-3",
-    "material-design-3-expressive"
+    "android-apps",
+    "jetpack-compose",
+    "material-3-expressive",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "apk-releases"
    ]
   },
   {
@@ -288,8 +274,8 @@
    ]
   },
   {
-   "name": "my-tauri-apps",
-   "url": "https://github.com/minhtrong67/my-tauri-apps",
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
    "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
    "fork": false,
    "stars": 1,
@@ -337,8 +323,8 @@
    ]
   },
   {
-   "name": "my-chrome-extensions",
-   "url": "https://github.com/minhtrong67/my-chrome-extensions",
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
    "text": "lightweight chrome extensions support manifest v3",
    "fork": false,
    "stars": 1,
@@ -351,8 +337,8 @@
    ]
   },
   {
-   "name": "my-portfolio-web",
-   "url": "https://github.com/minhtrong67/my-portfolio-web",
+   "name": "my-portfolio",
+   "url": "https://github.com/minhtrong67/my-portfolio",
    "text": "",
    "fork": false,
    "stars": 0,
