@@ -1,33 +1,33 @@
 {
- "key": "e768e9be",
+ "key": "9d5dab27",
  "stars": 7,
- "contributions": 178,
- "repos": 8,
+ "contributions": 183,
+ "repos": 9,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   4224859
+   4287475
   ],
   [
    "TypeScript",
-   4011303
+   4141731
   ],
   [
    "Kotlin",
-   1700968
+   1710610
   ],
   [
    "CSS",
-   1208586
+   1276447
   ],
   [
    "Rust",
-   1072777
+   1099136
   ],
   [
    "HTML",
-   834394
+   866321
   ],
   [
    "Slint",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 9,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 16
  },
  "pins": [
@@ -343,6 +343,15 @@
     "manifest-v3",
     "material-design"
    ]
+  },
+  {
+   "name": "public-archive",
+   "url": "https://github.com/minhtrong67/public-archive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
   },
   {
    "name": "my-portfolio",
