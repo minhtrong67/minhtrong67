@@ -1,5 +1,5 @@
 {
- "key": "a780383d",
+ "key": "9a69faba",
  "stars": 7,
  "contributions": 183,
  "repos": 9,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 16
  },
  "pins": [
