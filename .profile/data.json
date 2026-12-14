@@ -1,0 +1,345 @@
+{
+ "key": "479df014",
+ "stars": 6,
+ "contributions": 192,
+ "repos": 10,
+ "followers": 2,
+ "languages": [
+  [
+   "TypeScript",
+   4877521
+  ],
+  [
+   "JavaScript",
+   4066263
+  ],
+  [
+   "Kotlin",
+   1831860
+  ],
+  [
+   "CSS",
+   1349527
+  ],
+  [
+   "HTML",
+   945762
+  ],
+  [
+   "Rust",
+   908730
+  ],
+  [
+   "Python",
+   224868
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 16
+ },
+ "pins": [
+  {
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
+   "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android-studio",
+    "kotlin",
+    "android-apps",
+    "jetpack-compose",
+    "material-3-expressive",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "apk-releases"
+   ]
+  },
+  {
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
+   "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "desktop-app",
+    "tauri-v2",
+    "rust",
+    "tailwindcss-v4",
+    "typescript",
+    "react",
+    "fluent-design",
+    "material-3-expressive-design",
+    "webview"
+   ]
+  },
+  {
+   "name": "my-web-apps",
+   "url": "https://github.com/minhtrong67/my-web-apps",
+   "text": "react slop web apps with firebase support pwa apps",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "tailwindcss-v4",
+    "firebase",
+    "pwa-app",
+    "react",
+    "web-app",
+    "material-design"
+   ]
+  },
+  {
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
+   "text": "lightweight chrome extensions support manifest v3",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "chrome-extension",
+    "html-css-javascript",
+    "manifest-v3",
+    "material-design"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "my-rust-apps",
+   "url": "https://github.com/minhtrong67/my-rust-apps",
+   "text": "rewrite microslop softwares with rust native",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "desktop-app",
+    "egui",
+    "rust",
+    "slint",
+    "cargo",
+    "native-app"
+   ]
+  },
+  {
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
+   "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android-studio",
+    "kotlin",
+    "android-apps",
+    "jetpack-compose",
+    "material-3-expressive",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "apk-releases"
+   ]
+  },
+  {
+   "name": "my-web-apps",
+   "url": "https://github.com/minhtrong67/my-web-apps",
+   "text": "react slop web apps with firebase support pwa apps",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "tailwindcss-v4",
+    "firebase",
+    "pwa-app",
+    "react",
+    "web-app",
+    "material-design"
+   ]
+  },
+  {
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
+   "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "desktop-app",
+    "tauri-v2",
+    "rust",
+    "tailwindcss-v4",
+    "typescript",
+    "react",
+    "fluent-design",
+    "material-3-expressive-design",
+    "webview"
+   ]
+  },
+  {
+   "name": "my-cli-tools",
+   "url": "https://github.com/minhtrong67/my-cli-tools",
+   "text": "utitlities tool with python and batch file",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": [
+    "cli-tool",
+    "powershell",
+    "python",
+    "terminal-ui",
+    "batch-file",
+    "clang",
+    "vbscript"
+   ]
+  },
+  {
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
+   "text": "lightweight chrome extensions support manifest v3",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "chrome-extension",
+    "html-css-javascript",
+    "manifest-v3",
+    "material-design"
+   ]
+  },
+  {
+   "name": "minhtrong67",
+   "url": "https://github.com/minhtrong67/minhtrong67",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "expressive-profile",
+   "url": "https://github.com/minhtrong67/expressive-profile",
+   "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "public-archive",
+   "url": "https://github.com/minhtrong67/public-archive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "my-portfolio",
+   "url": "https://github.com/minhtrong67/my-portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
