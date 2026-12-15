@@ -1,33 +1,33 @@
 {
- "key": "479df014",
- "stars": 6,
- "contributions": 192,
+ "key": "d4ff10aa",
+ "stars": 4,
+ "contributions": 200,
  "repos": 10,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   4877521
+   12223864
   ],
   [
    "JavaScript",
-   4066263
+   4089851
   ],
   [
    "Kotlin",
-   1831860
+   1842752
   ],
   [
    "CSS",
-   1349527
+   1381404
   ],
   [
    "HTML",
-   945762
+   975488
   ],
   [
    "Rust",
-   908730
+   925490
   ],
   [
    "Python",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 9,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 16
  },
  "pins": [
@@ -204,22 +208,6 @@
  ],
  "all": [
   {
-   "name": "my-rust-apps",
-   "url": "https://github.com/minhtrong67/my-rust-apps",
-   "text": "rewrite microslop softwares with rust native",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": [
-    "desktop-app",
-    "egui",
-    "rust",
-    "slint",
-    "cargo",
-    "native-app"
-   ]
-  },
-  {
    "name": "my-mobile-apps",
    "url": "https://github.com/minhtrong67/my-mobile-apps",
    "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
@@ -275,23 +263,6 @@
    ]
   },
   {
-   "name": "my-cli-tools",
-   "url": "https://github.com/minhtrong67/my-cli-tools",
-   "text": "utitlities tool with python and batch file",
-   "fork": false,
-   "stars": 1,
-   "language": "C",
-   "topics": [
-    "cli-tool",
-    "powershell",
-    "python",
-    "terminal-ui",
-    "batch-file",
-    "clang",
-    "vbscript"
-   ]
-  },
-  {
    "name": "my-browser-extensions",
    "url": "https://github.com/minhtrong67/my-browser-extensions",
    "text": "lightweight chrome extensions support manifest v3",
@@ -340,6 +311,39 @@
    "stars": 0,
    "language": "HTML",
    "topics": []
+  },
+  {
+   "name": "my-rust-apps",
+   "url": "https://github.com/minhtrong67/my-rust-apps",
+   "text": "rewrite microslop softwares with rust native",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "desktop-app",
+    "egui",
+    "rust",
+    "slint",
+    "cargo",
+    "native-app"
+   ]
+  },
+  {
+   "name": "my-cli-tools",
+   "url": "https://github.com/minhtrong67/my-cli-tools",
+   "text": "utitlities tool with python and batch file",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "cli-tool",
+    "powershell",
+    "python",
+    "terminal-ui",
+    "batch-file",
+    "clang",
+    "vbscript"
+   ]
   }
  ]
 }
