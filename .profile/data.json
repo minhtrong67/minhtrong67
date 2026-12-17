@@ -1,17 +1,17 @@
 {
- "key": "9811ee0d",
+ "key": "baf3e345",
  "stars": 4,
- "contributions": 209,
- "repos": 10,
+ "contributions": 216,
+ "repos": 12,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   12317412
+   12322793
   ],
   [
    "JavaScript",
-   4093955
+   4090388
   ],
   [
    "Kotlin",
@@ -19,19 +19,19 @@
   ],
   [
    "CSS",
-   1406561
+   1406664
+  ],
+  [
+   "Rust",
+   986068
   ],
   [
    "HTML",
    976438
   ],
   [
-   "Rust",
-   953962
-  ],
-  [
    "Python",
-   224868
+   224441
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 10,
     "day": 17,
     "today": true
    },
@@ -283,6 +283,24 @@
     "manifest-v3",
     "material-design"
    ]
+  },
+  {
+   "name": "gpui-kit-material",
+   "url": "https://github.com/minhtrong67/gpui-kit-material",
+   "text": "Material 3 (Expressive) design tokens, motion and components for GPUI, built on GPUI Base",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "iced_md3",
+   "url": "https://github.com/minhtrong67/iced_md3",
+   "text": "Implementation of the Material Design 3 system for the Iced GUI library",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   },
   {
    "name": "minhtrong67",
