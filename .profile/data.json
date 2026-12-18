@@ -1,13 +1,13 @@
 {
- "key": "2fd08159",
- "stars": 4,
- "contributions": 220,
- "repos": 12,
+ "key": "1500060b",
+ "stars": 5,
+ "contributions": 219,
+ "repos": 10,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   12466254
+   12705254
   ],
   [
    "JavaScript",
@@ -19,19 +19,19 @@
   ],
   [
    "CSS",
-   1434006
+   1446685
   ],
   [
    "Rust",
-   1077106
+   1231693
   ],
   [
    "HTML",
-   976916
+   977614
   ],
   [
    "Python",
-   227451
+   228591
   ]
  ],
  "days": [
@@ -131,12 +131,12 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 8,
     "day": 17,
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 18,
     "today": true
    },
@@ -220,6 +220,15 @@
  ],
  "all": [
   {
+   "name": "minhtrong67",
+   "url": "https://github.com/minhtrong67/minhtrong67",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "my-mobile-apps",
    "url": "https://github.com/minhtrong67/my-mobile-apps",
    "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
@@ -287,33 +296,6 @@
     "manifest-v3",
     "material-design"
    ]
-  },
-  {
-   "name": "gpui-kit-material",
-   "url": "https://github.com/minhtrong67/gpui-kit-material",
-   "text": "Material 3 (Expressive) design tokens, motion and components for GPUI, built on GPUI Base",
-   "fork": true,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "iced_md3",
-   "url": "https://github.com/minhtrong67/iced_md3",
-   "text": "Implementation of the Material Design 3 system for the Iced GUI library",
-   "fork": true,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "minhtrong67",
-   "url": "https://github.com/minhtrong67/minhtrong67",
-   "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
   },
   {
    "name": "expressive-profile",
