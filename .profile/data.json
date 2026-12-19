@@ -1,13 +1,13 @@
 {
- "key": "6ba531ac",
+ "key": "65f596ef",
  "stars": 5,
- "contributions": 221,
- "repos": 10,
+ "contributions": 220,
+ "repos": 9,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   12858485
+   13124360
   ],
   [
    "JavaScript",
@@ -19,15 +19,15 @@
   ],
   [
    "CSS",
-   1458536
+   1476445
   ],
   [
    "Rust",
-   1290887
+   1409090
   ],
   [
    "HTML",
-   978278
+   935147
   ],
   [
    "Python",
@@ -57,7 +57,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 1,
     "day": 3,
     "today": false
    },
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 19,
     "today": true
    }
@@ -155,27 +155,25 @@
   {
    "name": "my-mobile-apps",
    "url": "https://github.com/minhtrong67/my-mobile-apps",
-   "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
+   "text": "Lightweight native Android apps built with Kotlin, Jetpack Compose & Material 3 Expressive.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
    "topics": [
-    "android-studio",
     "kotlin",
     "android-apps",
     "jetpack-compose",
-    "material-3-expressive",
     "native-apps",
     "firebase",
     "sqlite",
     "gradle",
-    "apk-releases"
+    "material-3-expressive-design"
    ]
   },
   {
    "name": "my-desktop-apps",
    "url": "https://github.com/minhtrong67/my-desktop-apps",
-   "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
+   "text": "Lightweight Tauri 2, Rust & React desktop apps styled with Material Design 3 and Fluent Design.",
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
@@ -188,13 +186,14 @@
     "react",
     "fluent-design",
     "material-3-expressive-design",
-    "webview"
+    "webview",
+    "claude"
    ]
   },
   {
    "name": "my-web-apps",
    "url": "https://github.com/minhtrong67/my-web-apps",
-   "text": "react slop web apps with firebase support pwa apps",
+   "text": "Installable React, Vite & Firebase web apps (PWAs) styled with Material 3 Expressive.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -204,13 +203,15 @@
     "pwa-app",
     "react",
     "web-app",
-    "material-design"
+    "javascript",
+    "material-3-expressive-design",
+    "typescript"
    ]
   },
   {
    "name": "my-browser-extensions",
    "url": "https://github.com/minhtrong67/my-browser-extensions",
-   "text": "lightweight chrome extensions support manifest v3",
+   "text": "Lightweight, privacy-first Manifest V3 Chromium extensions styled with Material Design.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -226,36 +227,36 @@
   {
    "name": "minhtrong67",
    "url": "https://github.com/minhtrong67/minhtrong67",
-   "text": "My GitHub profile",
+   "text": "Auto-updated GitHub profile README powered by Expressive Profile and GitHub Actions.",
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
+   "topics": [
+    "github-profile"
+   ]
   },
   {
    "name": "my-mobile-apps",
    "url": "https://github.com/minhtrong67/my-mobile-apps",
-   "text": "pure native and super lightweight android apps built with kotlin and material design 3 (expressive) design style",
+   "text": "Lightweight native Android apps built with Kotlin, Jetpack Compose & Material 3 Expressive.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
    "topics": [
-    "android-studio",
     "kotlin",
     "android-apps",
     "jetpack-compose",
-    "material-3-expressive",
     "native-apps",
     "firebase",
     "sqlite",
     "gradle",
-    "apk-releases"
+    "material-3-expressive-design"
    ]
   },
   {
    "name": "my-web-apps",
    "url": "https://github.com/minhtrong67/my-web-apps",
-   "text": "react slop web apps with firebase support pwa apps",
+   "text": "Installable React, Vite & Firebase web apps (PWAs) styled with Material 3 Expressive.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -265,13 +266,15 @@
     "pwa-app",
     "react",
     "web-app",
-    "material-design"
+    "javascript",
+    "material-3-expressive-design",
+    "typescript"
    ]
   },
   {
    "name": "my-desktop-apps",
    "url": "https://github.com/minhtrong67/my-desktop-apps",
-   "text": "tauri apps built with rust and react slop include webview2 manager but it still better than trash electron slop apps",
+   "text": "Lightweight Tauri 2, Rust & React desktop apps styled with Material Design 3 and Fluent Design.",
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
@@ -284,13 +287,14 @@
     "react",
     "fluent-design",
     "material-3-expressive-design",
-    "webview"
+    "webview",
+    "claude"
    ]
   },
   {
    "name": "my-browser-extensions",
    "url": "https://github.com/minhtrong67/my-browser-extensions",
-   "text": "lightweight chrome extensions support manifest v3",
+   "text": "Lightweight, privacy-first Manifest V3 Chromium extensions styled with Material Design.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -313,25 +317,18 @@
   {
    "name": "public-archive",
    "url": "https://github.com/minhtrong67/public-archive",
-   "text": "",
+   "text": "Personal archive of scripts, Material Design 3 skills, shortcuts, and source code backups.",
    "fork": false,
    "stars": 0,
    "language": "PowerShell",
-   "topics": []
-  },
-  {
-   "name": "my-portfolio",
-   "url": "https://github.com/minhtrong67/my-portfolio",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
+   "topics": [
+    "archived-source"
+   ]
   },
   {
    "name": "my-rust-apps",
    "url": "https://github.com/minhtrong67/my-rust-apps",
-   "text": "rewrite microslop softwares with rust native",
+   "text": "Fast, lightweight native Windows apps written in Rust using egui and Slint.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -347,7 +344,7 @@
   {
    "name": "my-cli-tools",
    "url": "https://github.com/minhtrong67/my-cli-tools",
-   "text": "utitlities tool with python and batch file",
+   "text": "Lightweight Windows CLI tools and everyday utilities written in C, Python, and batch scripts.",
    "fork": false,
    "stars": 0,
    "language": "C",
