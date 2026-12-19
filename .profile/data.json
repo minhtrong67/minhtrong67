@@ -1,6 +1,6 @@
 {
- "key": "65f596ef",
- "stars": 5,
+ "key": "90601e25",
+ "stars": 4,
  "contributions": 220,
  "repos": 9,
  "followers": 2,
@@ -225,17 +225,6 @@
  ],
  "all": [
   {
-   "name": "minhtrong67",
-   "url": "https://github.com/minhtrong67/minhtrong67",
-   "text": "Auto-updated GitHub profile README powered by Expressive Profile and GitHub Actions.",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": [
-    "github-profile"
-   ]
-  },
-  {
    "name": "my-mobile-apps",
    "url": "https://github.com/minhtrong67/my-mobile-apps",
    "text": "Lightweight native Android apps built with Kotlin, Jetpack Compose & Material 3 Expressive.",
@@ -303,6 +292,17 @@
     "html-css-javascript",
     "manifest-v3",
     "material-design"
+   ]
+  },
+  {
+   "name": "minhtrong67",
+   "url": "https://github.com/minhtrong67/minhtrong67",
+   "text": "Auto-updated GitHub profile README powered by Expressive Profile and GitHub Actions.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "github-profile"
    ]
   },
   {
