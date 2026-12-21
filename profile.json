@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "minhtrong67",
-  "seed": "#FF5CA8",
+  "seed": "#B36CFF",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
@@ -195,13 +195,13 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://portfolio-minhtrong67.vercel.app/",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "",
+        "url": "https://github.com/minhtrong67",
         "style": "tonal"
       }
     ]
