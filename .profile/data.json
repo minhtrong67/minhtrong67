@@ -1,9 +1,9 @@
 {
- "key": "5f52445e",
+ "key": "ae350b88",
  "stars": 4,
- "contributions": 238,
+ "contributions": 240,
  "repos": 9,
- "followers": 2,
+ "followers": 3,
  "languages": [
   [
    "TypeScript",
@@ -19,7 +19,7 @@
   ],
   [
    "Rust",
-   1513416
+   1512697
   ],
   [
    "CSS",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 12,
     "day": 22,
     "today": true
    },
@@ -325,7 +325,8 @@
     "rust",
     "slint",
     "cargo",
-    "native-app"
+    "cargo-workspace",
+    "gpui"
    ]
   },
   {
