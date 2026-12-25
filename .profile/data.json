@@ -1,33 +1,33 @@
 {
- "key": "dd5a7375",
+ "key": "d668f32c",
  "stars": 4,
- "contributions": 249,
+ "contributions": 253,
  "repos": 10,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   13459585
+   13922350
   ],
   [
    "JavaScript",
-   4166056
+   4172146
   ],
   [
    "Kotlin",
    1845542
   ],
   [
-   "CSS",
-   1495961
+   "Rust",
+   1609214
   ],
   [
-   "Rust",
-   1472797
+   "CSS",
+   1504951
   ],
   [
    "HTML",
-   941806
+   942124
   ],
   [
    "Python",
@@ -133,14 +133,18 @@
    {
     "c": 7,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 14,
+  "current": 15,
   "longest": 16
  },
  "pins": [
@@ -287,13 +291,20 @@
    ]
   },
   {
-   "name": "mtkey-for-windows",
-   "url": "https://github.com/minhtrong67/mtkey-for-windows",
-   "text": "",
+   "name": "mtkey",
+   "url": "https://github.com/minhtrong67/mtkey",
+   "text": "Lightweight Vietnamese & English keyboard for Windows 10/11 (C++17, Win32, zero runtime).",
    "fork": false,
    "stars": 0,
-   "language": null,
-   "topics": []
+   "language": "C++",
+   "topics": [
+    "cplusplus",
+    "cpp17",
+    "input-method",
+    "lightweight",
+    "win32",
+    "nsis-installer"
+   ]
   },
   {
    "name": "minhtrong67",
