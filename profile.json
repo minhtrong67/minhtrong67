@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "minhtrong67",
-  "seed": "#B36CFF",
-  "seedFromAvatar": false,
+  "seed": "#372F2A",
+  "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -31,7 +31,11 @@
       },
       {
         "icon": "coffee",
-        "label": "Love Coffee"
+        "label": "Coffee Lover"
+      },
+      {
+        "icon": "code",
+        "label": "Vibe Coder"
       }
     ]
   },
@@ -43,7 +47,7 @@
         "label": "Developer and designer"
       },
       {
-        "icon": "code",
+        "icon": "favorite",
         "label": "Mostly web and app"
       },
       {
@@ -63,14 +67,6 @@
             "label": "React"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
-          },
-          {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
             "icon": "brand:tauri",
             "label": "Tauri"
           },
@@ -83,32 +79,40 @@
             "label": "Kotlin"
           },
           {
-            "icon": "brand:firebase",
-            "label": "Firebase"
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:solid",
+            "label": "Solid"
           },
           {
             "icon": "brand:dotnet",
             "label": ".NET"
           },
           {
-            "icon": "brand:postgresql",
-            "label": "PostgreSQL"
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:firebase",
+            "label": "Firebase"
           },
           {
             "icon": "brand:sqlite",
             "label": "SQLite"
           },
           {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
             "icon": "brand:nodedotjs",
             "label": "Node.js"
-          },
-          {
-            "icon": "brand:mongodb",
-            "label": "MongoDB"
-          },
-          {
-            "icon": "brand:tailwindcss",
-            "label": "TailwindCSS"
           },
           {
             "icon": "brand:python",
@@ -124,16 +128,16 @@
             "label": "Git"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
           },
           {
             "icon": "brand:vercel",
             "label": "Vercel"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
             "icon": "brand:android",
@@ -184,10 +188,14 @@
       {
         "icon": "brand:github",
         "url": "https://github.com/minhtrong67"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/minhtrongx67"
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
+    "fill": "filled",
     "card": true
   },
   "buttons": {
