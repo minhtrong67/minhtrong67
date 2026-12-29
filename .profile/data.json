@@ -1,7 +1,7 @@
 {
- "key": "1f703937",
+ "key": "d2f6ad61",
  "stars": 4,
- "contributions": 270,
+ "contributions": 272,
  "repos": 10,
  "followers": 3,
  "languages": [
@@ -118,9 +118,13 @@
    {
     "c": 4,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 18,
-  "longest": 18
+  "current": 19,
+  "longest": 19
  },
  "pins": [
   {
@@ -327,7 +331,7 @@
   {
    "name": "my-rust-apps",
    "url": "https://github.com/minhtrong67/my-rust-apps",
-   "text": "Fast, lightweight native Windows apps written in Rust using egui and Slint.",
+   "text": "Fast, lightweight native Windows apps written in Rust and GPUI",
    "fork": false,
    "stars": 0,
    "language": "Rust",
